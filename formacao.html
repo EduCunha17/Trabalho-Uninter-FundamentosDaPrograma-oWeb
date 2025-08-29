@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formação</title>
+      <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Aqui é o menu -->
+    <header class="header">
+    <div class="Tema">Formação</div>
+    <ul class="menu">
+        <li><a href="index.html">Sobre Mim</a></li>
+        <li><a href="portfolio.html">Portfólio</a></li>
+        <li><a href="contato.html">Contato</a></li>
+    </ul>
+    </header>
+
+<main class="corpoformacao">
+    <!--Aqui ficará o corpo do site -->
+    <div class="corpo2">
+        <img   src ="Midias/formacao.png" alt="icone de formação">
+        <section>
+        <h2 class="texto" >Ensino Médio</h2>
+        <p class="texto" style="font-family: Arial, Helvetica, sans-serif   ;" >Me formei no Ensino Médio em 2019 no Colégio Análise zona sul de São paulo, que é onde cresci. La tive algumas dificuldades de socialização e de aprendizado mas eu sempre me superei</p>
+        </section>
+        <br>
+        <section>
+        <h2 class="texto">Faculdade São Judas Tadeu</h2>
+        <p class="texto" style="font-family: Arial, Helvetica, sans-serif;">Tive que cumprir meu desejo de estudar Design de animação, e foi na São Judas da Paulista em São Paulo que escolhi estudar. Foi dois anos de estudos e práticas de artes e sua história. Infelizmente não pude completar o curso por problemas financeiros.</p>
+        </section>
+        <br>
+        <section> 
+        <h2 class="texto"> Esacola SAGA</h2>
+        <p class="texto" style="font-family: Arial, Helvetica, sans-serif;">Entrei nesta escola para aprofundar no que gostava que era o Visual, e eu tive muitas aulas e praticas interessantes, concluir esse curso completo de design profissionalizante antes de me decidir ingressar na Tecnologia.</p>  
+        </section>
+    </div>
+</main>
+<!-- Comandos -->
+<script>
+          document.querySelectorAll('.menu a').forEach(link => {
+       link.addEventListener('click', function(e) {
+           e.preventDefault(); // impede que a página mude imediatamente
+
+        // animação
+           this.classList.add('active');
+           setTimeout(() => this.classList.remove('active'), 300);
+
+        // depois de 300ms, muda de página
+           setTimeout(() => {
+              window.location.href = this.href;
+           }, 300);
+       });
+     });
+</script>
+
+     
+</body>
+</html> 

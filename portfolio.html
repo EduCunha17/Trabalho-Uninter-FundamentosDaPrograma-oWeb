@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio</title>
+      <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Aqui é o menu -->
+    <header class="header">
+    <div class="Tema">Portfólio</div>
+    <ul class="menu">
+        <li><a href="index.html">Sobre Mim</a></li>
+        <li><a href="Contato.html">Contato</a></li>
+        <li><a href="formacao.html">Formação</a></li>
+    </ul>
+    </header>
+
+<main>
+    <!--Aqui ficará o corpo do site -->
+    <div class="corpo2">
+        <img class="imagem" src ="Midias/ImagemPortfolio.jpeg" alt="arte feita por mim">
+        <p class="texto" style="font-family: Arial, Helvetica, sans-serif;">Eu sou o Eduardo, e a arte é parte do meu DNA. Tenho um olhar afiado para cores, formas e composições, e isso se traduz nas minhas ilustrações digitais. Meu mundo é visual: cada traço que faço carrega intenção, criatividade e atenção aos detalhes. Não é só “desenhar por desenhar” , é criar experiências, transmitir ideias e emoções através da imagem.
+
+Gosto de explorar diferentes estilos, brincar com cores e texturas, e sempre busco inovar no que faço. A prática constante me deu disciplina e paciência, mas também me mantém curioso, sempre procurando novas técnicas e inspirações. Minhas criações são um reflexo da minha personalidade: criativo, geek e uma identidade.
+Aqui está alguns projetos feitos quando estava focado no conteúdo visual, antes de ingressar na programação:</p>
+         <br>
+         <img class="imagem" src="Midias/portfolio1.jpeg" alt="edição de imagem de photoshop" style="width: 800px; height: 800px;">
+         <br>
+         <video src="Midias/portfolio2.mp4" controls style="width: 1000px; height: 1000px;"></video>
+         <br>
+         <img class="imagem" src="Midias/portfolio3.jpeg" alt="edição de imagem de photoshop" style="width: 800px; height: 800px;">
+         <br>
+         <img class="imagem" src="Midias/portfolio4.jpeg" alt="edição de imagem de photoshop" style="width: 800px; height: 800px;">
+
+    </div>
+</main>
+<!-- Comandos -->
+<script>
+          document.querySelectorAll('.menu a').forEach(link => {
+       link.addEventListener('click', function(e) {
+           e.preventDefault(); // impede que a página mude imediatamente
+
+        // animação
+           this.classList.add('active');
+           setTimeout(() => this.classList.remove('active'), 300);
+
+        // depois de 300ms, muda de página
+           setTimeout(() => {
+              window.location.href = this.href;
+           }, 300);
+       });
+     });
+</script>
+
+     
+</body>
+</html> 

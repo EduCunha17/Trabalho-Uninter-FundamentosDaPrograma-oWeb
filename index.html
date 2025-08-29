@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Mim</title>
+      <link rel="stylesheet" href="style.css">
+      
+  
+</head>
+<body>
+      <!-- Aqui é o menu -->
+    <header class="header"> 
+        <div class="Tema">Sobre Mim</div>
+        <ul class="menu">
+            <li><a href="portfolio.html">Portfólio</a></li>
+            <li><a href="formacao.html">Formação</a></li>
+            <li><a href="contato.html">Contato</a></li>
+        </ul>
+    </header>
+      <!--Aqui ficará o corpo do site -->
+    <main>
+        <div class="corpo">
+            <img class="imagem" src="Midias/MinhaImagem.jpeg" alt="minha imagem">
+            <p class="texto" style="font-family: Arial, Helvetica, sans-serif;">Oi, eu sou o Eduardo. Atualmente estou estagiando na área de Tecnologia em Análise e Desenvolvimento de Sistemas, o que já me coloca em contato direto com o mundo da programação e do desenvolvimento web. Estou estudando ADS na Uninter, mergulhando fundo em fundamentos como JavaScript, lógica de programação e desenvolvimento de sistemas.
+
+Sou um cara bem visual e criativo: curto ilustração digital e já compartilhei minhas artes no Instagram. Essa experiência me deu disciplina e paciência, além de mostrar que tenho um olhar artístico que ajuda até na área de tecnologia, quando penso em design e usabilidade.
+
+Minha rotina é bem equilibrada: faço academia algumas vezes na semana, jogo videogame (recomendação da psicóloga pra relaxar e controlar a ansiedade) e sigo firme nos estudos. Também lido com enxaqueca crônica, o que me ensinou a me organizar melhor com alimentação e rotina pra não perder o ritmo.
+
+Resumindo: tô sempre buscando evoluir, tanto no lado profissional quanto no pessoal. Criatividade, dedicação e vontade de aprender são minhas marcas registradas.</p>
+        </div>
+    </main>
+    <!-- Comandos -->
+
+    <script>
+          document.querySelectorAll('.menu a').forEach(link => {
+       link.addEventListener('click', function(e) {
+           e.preventDefault(); // impede que a página mude imediatamente
+
+        // animação
+           this.classList.add('active');
+           setTimeout(() => this.classList.remove('active'), 300);
+
+        // depois de 300ms, muda de página
+           setTimeout(() => {
+              window.location.href = this.href;
+           }, 300);
+       });
+     });
+    </script>
+</body>
+</html> 

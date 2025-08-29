@@ -1,0 +1,122 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to bottom, #000000, #ffffff); /* fundo em degradê do preto pro branco */
+    background-size: cover;  /* cobre a tela toda */
+    background-repeat: no-repeat; /* não repete o degradê */
+    background-attachment: fixed; /* fundo fica fixo mesmo rolando a página */
+    font-family: Arial, sans-serif; /* fonte padrão do site */
+}
+
+/* Header fixo */
+.header {
+    display: flex; /* deixa os elementos lado a lado (logo e menu) */
+    align-items: center; /* centraliza verticalmente dentro do header */
+    padding: 20px;
+    position: fixed; /* header grudado no topo */
+    top: 0;
+    left: 0;
+    width: 100%; /* ocupa toda a largura da tela */
+    background: #242424; /* fundo escuro */
+    color: white; 
+    z-index: 1000; /* fica por cima do resto da página */
+}
+
+/* Logo */
+.Tema {
+    font-size: larger;
+    text-transform: uppercase; /* deixa tudo maiúsculo */
+    font-weight: bold; /* negrito */
+}
+
+/* Menu alinhado à direita */
+.menu {
+    margin-right:50px ;
+    display: flex; /* menu em linha */
+    gap: 50px; /* espaço entre os itens */
+    list-style: none; /* tira as bolinhas da lista */
+    margin-left: auto; /* empurra o menu pro lado direito */
+}
+
+.menu li {
+    font-size: 12px;
+    font-family: Arial;
+    text-transform: uppercase; /* maiúsculo */
+    font-weight: bold; /* negrito */
+}
+
+a {
+    text-decoration: none; /* tira o sublinhado dos links */
+    color: white; /* cor branca pros links */
+}
+
+/* Main abaixo do header */
+main {
+    margin-top: 100px; /* cria espaço pra não ficar escondido pelo header fixo */
+    display: flex;
+    justify-content: center; /* joga o conteúdo pro meio da tela */
+}
+
+/* Corpo centralizado */
+.corpo {
+    border-radius: 10px; /* cantos arredondados */
+    box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.5); /* sombra pra dar destaque */
+    display: flex; /* imagem e texto lado a lado */
+    align-items: center;   /* centraliza verticalmente a imagem com o texto */
+    background-color: #333; /* fundo cinza escuro */
+    width: 90%; 
+    max-width: 1500px; /* limite de largura */
+    height: auto;          /* altura cresce conforme o conteúdo */
+    padding: 40px;
+    margin: 20px 0;
+    color: white; /* texto branco */
+    gap: 40px;             /* espaço entre imagem e texto */
+}
+
+.imagem {
+    width: 200px; /* tamanho fixo da imagem */
+    height: auto;
+    box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.5); 
+    border-radius: 5%;   /* deixa a imagem meio arredondada */
+    flex-shrink: 0;       /* não deixa a imagem "amassar" quando a tela é pequena */
+}
+
+.texto {
+    flex: 1;               /* ocupa todo o espaço que sobra do lado da imagem */
+    text-align: center;    /* texto centralizado dentro da área dele */
+    font-size: 16px;
+    line-height: 1.6; /* altura entre as linhas pra não ficar tudo grudado */
+}
+
+.listacontato{
+    list-style: none; /* tira as bolinhas da lista */
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.corpo2 {
+    flex-direction: column; /* diferente do .corpo, esse coloca tudo em coluna */
+    border-radius: 10px;
+    box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;   /* centraliza no meio */
+    background-color: #333;
+    width: 90%;
+    max-width: 1500px;
+    height: auto;          /* cresce com o conteúdo */
+    padding: 40px;
+    margin: 20px 0;
+    color: white;
+    gap: 40px;             /* espaço entre os itens */
+}
+
+.menu a {
+    position: relative;
+    display: inline-block;
+    transition: transform 0.2s, color 0.2s; /* animação suave no hover ou clique */
+}
+
+.menu a.active {
+    color: #00d9ff;       /* link ativo fica azul */
+    transform: scale(1.2); /* aumenta um pouco quando está ativo */
+}

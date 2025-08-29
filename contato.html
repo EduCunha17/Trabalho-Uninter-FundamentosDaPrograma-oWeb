@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato</title>
+      <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Aqui é o menu -->
+    <header class="header">
+    <div class="Tema">Contato</div>
+    <ul class="menu">
+        <li><a href="index.html">Sobre Mim</a></li>
+        <li><a href="portfolio.html">Portfólio</a></li>
+        <li><a href="formacao.html">Formação</a></li>
+    </ul>
+    </header>
+
+<main>
+    <!--Aqui ficará o corpo do site -->
+    <div class="corpo">
+        <img  src ="Midias/contatos.png" alt="icone de contato">
+    <ul class="listacontato">
+        <li>Nome: Eduardo Ferreira da Cunha</li>
+        <br>
+        <li>Email: eduardocunha1702@gmail.com</li>
+        <br>
+        <li>Número: (11)99234-3450  </li>
+
+    </ul>
+    </div>
+</main>
+<!-- Comandos -->
+<script>
+          document.querySelectorAll('.menu a').forEach(link => {
+       link.addEventListener('click', function(e) {
+           e.preventDefault(); // impede que a página mude imediatamente
+
+        // animação
+           this.classList.add('active');
+           setTimeout(() => this.classList.remove('active'), 300);
+
+        // depois de 300ms, muda de página
+           setTimeout(() => {
+              window.location.href = this.href;
+           }, 300);
+       });
+     });
+</script>
+
+     
+</body>
+</html> 
